@@ -10,3 +10,8 @@ export function riskScoreLabel(score: number): RiskLabel {
   if (score >= 35) return "moderate";
   return "low";
 }
+
+/** True at the critical band (score ≥ 75). No updateauth is broadcast. */
+export function isCritical(score: number): boolean {
+  return riskScoreLabel(score) === "critical";
+}
