@@ -4,6 +4,8 @@ Educational **rule audit** of Antelope / WAX permission structures.
 
 Detects high-risk patterns such as `account@owner` including the same account's `@active` (self-control of owner), single-key owner thresholds, and empty permission trees. Scores are teaching signals only — never chain enforcement and never a broadcast path.
 
+Unsent `get_account` + `linked_actions` danger rules: [docs/AUDIT-QUERY.md](docs/AUDIT-QUERY.md).
+
 ```bash
 npm install && npm test && npm run dev
 ```
@@ -12,6 +14,7 @@ npm install && npm test && npm run dev
 | --- | --- |
 | [EDUCATION.md](./EDUCATION.md) | Learning path + attack table |
 | [RISK-SCORING.md](./RISK-SCORING.md) | Score bands and finding ids |
+| [docs/AUDIT-QUERY.md](./docs/AUDIT-QUERY.md) | get_account request + link audit |
 | [LINKAUTH.md](./LINKAUTH.md) | linkauth context |
 | [POLICY.md](./POLICY.md) | Scope boundaries |
 | [SECURITY.md](./SECURITY.md) | Threat model honesty |
