@@ -59,7 +59,7 @@ export default function PermissionAuditor() {
   const [mode, setMode] = useState<Mode>('live');
   const [account, setAccount] = useState('eosio');
   const [accountB, setAccountB] = useState('atomicassets');
-  const [rpcUrl, setRpcUrl] = useState(DEFAULT_RPC_URL);
+  const [rpcUrl, setRpcUrl] = useState<string>(DEFAULT_RPC_URL);
   const [batchText, setBatchText] = useState('eosio\natomicassets');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
