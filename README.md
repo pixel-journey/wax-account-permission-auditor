@@ -4,6 +4,8 @@ Educational **rule audit** of Antelope / WAX permission structures.
 
 Detects high-risk patterns such as `account@owner` including the same account's `@active` (self-control of owner), single-key owner thresholds, and empty permission trees. Scores are teaching signals only — never chain enforcement and never a broadcast path.
 
+A key of weight `2` meets a threshold of `2` and is not labeled unreachable or a single point of failure. A key of weight `1` is unreachable. The same key plus a wait of weight `1` is wait-gated. [WEIGHT-EQUALS.md](WEIGHT-EQUALS.md).
+
 Unsent `get_account` + `linked_actions` danger rules: [docs/AUDIT-QUERY.md](docs/AUDIT-QUERY.md).
 
 ```bash
